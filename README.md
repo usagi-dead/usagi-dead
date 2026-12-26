@@ -1,79 +1,53 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/5abbc3e7-3e4e-41f2-9545-5d94c170381c" width="90%" alt="Berserk Guts" />
+  <img src="https://github.com/user-attachments/assets/5abbc3e7-3e4e-41f2-9545-5d94c170381c" width="90%" alt="Banner" />
 </div>
 
 <h1 align="center">
-  Hi there 👋 I'm Alexander Luchinovich 
-  <img src="https://github.com/user-attachments/assets/3521e7e3-22b2-42d1-ae28-f975ec25120d" width="32px" alt="icon" />
+  Alexander Luchinovich
+  <img src="https://github.com/user-attachments/assets/3521e7e3-22b2-42d1-ae28-f975ec25120d" width="30px" alt="icon" />
 </h1>
 
-<h3 align="center">Frontend Developer (Angular / React) & UI/UX Designer</h3>
+<p align="center">
+  <strong>Frontend Developer (Angular / React) · UI/UX Designer</strong>
+</p>
 
 <div align="center">
-  <a href="https://t.me/usagi_dead" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="34" />
-  </a>&nbsp;
-  <a href="https://usagi-dead.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_My_Portfolio-101010?style=for-the-badge" alt="Portfolio" height="34" />
-  </a>&nbsp;
-  <a href="https://linkedin.com/in/usagi-dead" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="34" />
-  </a>&nbsp;
-  <a href="https://behance.net/usagi-dead" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" height="34" />
-  </a>&nbsp;
-  <a href="mailto:luchinovich2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34" />
-  </a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-00BC7D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://usagi-dead.github.io/portfolio/)
+[![Telegram](https://img.shields.io/badge/Telegram-18181B?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/usagi_dead)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/usagi-dead)
+[![Behance](https://img.shields.io/badge/Behance-18181B?style=for-the-badge&logo=behance&logoColor=1769FF)](https://behance.net/usagi-dead)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:luchinovich2006@gmail.com)
+
 </div>
 
-<br />
+---
 
-### 👨‍💻 About me:
+### About Me
 
-Frontend Developer with commercial experience in **React** and a primary focus on the **Angular** ecosystem. I handle the client side from idea to release:
-- 🎨 Designing user flows and creating **UI/UX mockups in Figma** from scratch.
-- 🏗 Building modular, scalable architecture with strict typing (**TypeScript, RxJS, Angular Signals, Redux Toolkit**).
-- 🏆 **2nd place** winner in "Web Design and Development" at the VI Republican ProfSkills Competition.
-- 🤖 Effectively applying modern **AI tools** to speed up routine workflows.
-- 💼 Check out my projects and designs in my **[Portfolio](https://usagi-dead.github.io/portfolio/)**.
+Frontend developer working with **React** and **Angular**. I handle the full client side from UI/UX mockups in **Figma** to production builds with strict TypeScript.
 
-<br />
+- Based in **Minsk, Belarus**, open to remote work or relocation.
+- Actively looking for a job and available for custom web and app development projects on order.
 
-### 🛠 Tech Stack & Tools:
+### Active Projects
 
-**Core & State Management:**
-<div align="left">
-  <img title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" alt="angular" />&nbsp;&nbsp;
-  <img title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript" />&nbsp;&nbsp;
-  <img title="RxJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rxjs/rxjs-original.svg" height="40" alt="rxjs" />&nbsp;&nbsp;
-  <img title="ReactJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />&nbsp;&nbsp;
-  <img title="Redux Toolkit" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux" />&nbsp;&nbsp;
-  <img title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-</div>
+- **[SeconDrive.by (Auction Platform)](https://github.com/uselessBit/auction-platform)**: B2B/B2C online car auction platform built with Angular 21 SSR, Signals, RxJS, Taiga UI, and Go.
+- **[Usagi Island](https://github.com/usagi-dead/usagi-island)**: macOS Dynamic Island-style mini media player and WireGuard/WireSock VPN capsule for Windows 11, built with Rust and Direct2D (SoundCloud, Yandex Music, Spotify).
 
-<br />
+### Tech Stack
 
-**UI / UX & Styling:**
-<div align="left">
-  <img title="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma" />&nbsp;&nbsp;
-  <img title="Tailwind CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwind" />&nbsp;&nbsp;
-  <img title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />&nbsp;&nbsp;
-  <img title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />&nbsp;&nbsp;
-  <img title="SASS/SCSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass" />&nbsp;&nbsp;
-  <img title="ChakraUI" src="https://github.com/user-attachments/assets/38cf15ea-df1c-4a4c-a263-a0a5f722c160" height="40" alt="chakra" />&nbsp;&nbsp;
-  <img title="Material UI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="mui" />
-</div>
+**Core**
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,ts,react,redux,js&theme=dark" alt="Core stack" />
+</p>
 
-<br />
+**UI / UX & Styling**
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,tailwind,html,css,sass&theme=dark" alt="UI and styling" />
+</p>
 
-**Environment, Build & Backend Base:**
-<div align="left">
-  <img title="ViteJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="40" alt="vite" />&nbsp;&nbsp;
-  <img title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />&nbsp;&nbsp;
-  <img title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker" />&nbsp;&nbsp;
-  <img title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" />&nbsp;&nbsp;
-  <img title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" />&nbsp;&nbsp;
-  <img title="Postman" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40" alt="postman" />&nbsp;&nbsp;
-  <img title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux" />
-</div>
+**Tools & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=vite,git,docker,nodejs,postgres,postman,linux,rust&theme=dark" alt="Tools and backend" />
+</p>
